@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Master data quality (synthetic)</title><style>body{font:15px system-ui;max-width:860px;margin:24px auto;padding:0 16px;color:#1b1f24}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left}.n{color:#555;font-size:13px}</style>
+<h1>Master data quality scorecard</h1><p class=n>Invented customer, vendor and material records with planted defects.</p>
+<table><tr><th>Entity</th><th>Records</th><th>Completeness</th><th>Validity</th><th>Uniqueness</th></tr><tr><td>Customers</td><td>1,560</td><td>97.1%</td><td>94.2%</td><td>96.0%</td></tr><tr><td>Vendors</td><td>624</td><td>97.1%</td><td>94.6%</td><td>96.2%</td></tr><tr><td>Materials</td><td>800</td><td>97.5%</td><td>94.5%</td><td>100.0%</td></tr></table>
+<h2>Duplicate detection (customers)</h2><p>64 pairs found against 60 planted: precision 86%, recall 92%.</p>
+<h2>Migration reconciliation (customers)</h2><p>Source 1,560 records, target 1,554. Missing in target: 6. Changed: 8. Open-balance control total differs by $-176,764.94.</p>
+<p class=n>Limits: invented data, planted defects are simpler than real ones, rules are examples.</p>
